@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "Risosteria Trentatre",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-15:00, 18:00-23:00",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "18:00-23:00",
+      "水曜日の営業時間": "18:00-23:00",
+      "木曜日の営業時間": "18:00-23:00",
+      "金曜日の営業時間": "18:00-23:00",
+      "土曜日の営業時間": "12:00-15:00, 18:00-23:00"
+    },
+    "source": "https://www.google.com/maps?cid=16924162409292184399",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "Risosteria Trentatre"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=16924162409292184399",
+    "https://risosteria-trentatre.jp/",
+    "https://tabelog.com/tokyo/A1313/A131303/13265598/",
+    "https://www.instagram.com/risosteria_trentatre/"
+  ],
+  "photoSource": {
+    "folder": "1Qvd2fklUoaigrR5QdcgrUmEB9uBDw3O_",
+    "hero": {
+      "driveId": "1JWoILWufQvGOiZNC_7RKC4uE_Ek0Qp55",
+      "title": "IMG_9466.PNG",
+      "width": 1179,
+      "height": 1275
+    },
+    "detail": {
+      "driveId": "1gnoyR4p_57Wk_oST0ANXc50fUavRGOHy",
+      "title": "IMG_9467.PNG",
+      "width": 1179,
+      "height": 1259
+    }
+  },
+  "omissions": [
+    "アラカルトのコペルト500円・5500円未満TC1500円の併記があり適用の解釈を避け固定料金は不掲載。祝日昼はGoogle週曜日と別なので予約確認。"
+  ]
+}
